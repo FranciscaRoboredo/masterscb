@@ -1,0 +1,26 @@
+<template>
+  <style>
+    @font-face{font-family:"Barlow Condensed";font-weight:800;src:url("assets/fonts/BarlowCondensed-ExtraBold.ttf");}
+    @font-face{font-family:"Barlow SemiCondensed";font-weight:600;src:url("assets/fonts/BarlowSemiCondensed-SemiBold.ttf");}
+    #root { position: absolute; inset: 0; background: #C81430; overflow: hidden; }
+    #ou-text { position: absolute; left: 160px; top: 700px; width: 700px; text-align: center; }
+    #ou-kicker { font-family: "Barlow Condensed"; font-weight: 800; font-size: 120px; color: #fff; text-transform: uppercase; line-height: 1; }
+    #ou-handle { font-family: "Barlow SemiCondensed"; font-weight: 600; font-size: 54px; color: #fff; margin-top: 40px; }
+    #ou-pill { display: inline-block; margin-top: 50px; padding: 18px 40px; background: #fff; border-radius: 60px;
+      font-family: "Barlow SemiCondensed"; font-weight: 600; font-size: 40px; color: #C81430; text-transform: uppercase; letter-spacing: 0.04em; }
+  </style>
+  <div id="root" data-composition-id="outro" data-width="1080" data-height="1920">
+    <div id="ou-text" class="clip" data-start="0" data-duration="3" data-track-index="0">
+      <div id="ou-kicker">Treina comigo</div>
+      <div id="ou-handle" data-var-text="handle">@franciscar_aquatrainer</div>
+      <div id="ou-pill">Plano Masters · 8 semanas</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ou-kicker", { scale: 0.9, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.6)" }, 0);
+    tl.fromTo("#ou-handle", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 0.3);
+    tl.fromTo("#ou-pill", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 0.5);
+    window.__timelines["outro"] = tl;
+  </script>
+</template>
