@@ -35,6 +35,13 @@
       "source": "pbakaus/impeccable",
       "sourceType": "github"
     },
+    "last30days": {
+      "commit": "7b4eb89f74979945734c6c8601ef25f78e5ce476",
+      "computedHash": "c7a8f4128398e3a6184bd43a8e383fb2fdf8e8016d69878d559a2ca32bcd0f1e",
+      "skillPath": "skills/last30days/SKILL.md",
+      "source": "mvanhorn/last30days-skill",
+      "sourceType": "github"
+    },
     "media-use": {
       "commit": "44ea2cb85e5aef984404ef515ac8e98895430f49",
       "computedHash": "3273ba90456b0e2a8a5f9f54a3b3cff9d90245cf6b5ffc93b8baeffc14edfab0",
